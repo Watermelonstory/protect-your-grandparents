@@ -1,0 +1,38 @@
+# Environment variables — never commit these
+.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Node (if added later)
+node_modules/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Cloudflare tunnel config — contains tunnel UUID and internal hostnames
+cloudflared-config*.yml
+*.cloudflared.yml
+
+# Windows setup scripts — contain local paths and credentials
+setup.bat
+setup.ps1

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scam Checker — Protect Your Grandparents</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================================================
+       SCREEN 1: NAME GATE
+       Shown first. Hidden once user enters their name.
+  ==================================================== -->
+  <div class="name-gate" id="nameGate">
+    <div class="name-gate-card">
+      <span class="logo-icon">🛡️</span>
+      <h1>Protect Your Grandparents</h1>
+      <p>Before we begin, what is your first name?<br />We will use it to greet you during our chat.</p>
+
+      <form id="nameForm" autocomplete="off">
+        <label for="userNameInput">Your First Name</label>
+        <input
+          type="text"
+          id="userNameInput"
+          name="firstName"
+          placeholder="e.g. Dorothy"
+          maxlength="40"
+          autocomplete="given-name"
+        />
+        <p class="error-msg" id="nameError">Please enter your first name to continue.</p>
+        <button type="submit" class="btn btn-primary">
+          Start the Scam Checker →
+        </button>
+      </form>
+
+      <p style="margin-top:1.5rem; font-size:0.9rem; color:#888;">
+        We only ask for your first name. No email, no password, no personal information.
+      </p>
+    </div>
+  </div>
+
+  <!-- ===================================================
+       SCREEN 2: CHAT INTERFACE
+       Hidden until name is entered. Then shown.
+  ==================================================== -->
+  <div class="chat-page" id="chatPage">
+
+    <!-- Chat Header -->
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <span class="chat-header-icon">🛡️</span>
+        <div>
+          <h1>Scam Checker</h1>
+          <span class="welcome-name" id="welcomeName">Hello!</span>
+        </div>
+      </div>
+      <a href="index.html" class="btn btn-secondary" style="font-size:0.9rem; padding:0.5rem 1rem; min-width:auto;">
+        ← Home
+      </a>
+    </div>
+
+    <!-- Chat Messages Area -->
+    <div class="chat-body" id="chatBody">
+      <!-- Messages are inserted here by chat.js -->
+    </div>
+
+    <!-- Disclaimer -->
+    <div class="chat-disclaimer">
+      ⚠️ This tool helps spot warning signs. It cannot guarantee safety. When in doubt — call a family member first.
+    </div>
+
+    <!-- Chat Input Bar -->
+    <div class="chat-input-bar">
+      <div class="chat-input-inner">
+        <textarea
+          id="userInput"
+          placeholder="Paste the suspicious message here, or describe what happened…"
+          rows="2"
+          maxlength="4000"
+        ></textarea>
+        <button class="send-btn" id="sendBtn" title="Send message" aria-label="Send">
+          ➤
+        </button>
+      </div>
+      <p class="input-hint">Press the button or hit Enter to send &nbsp;|&nbsp; Shift+Enter for a new line</p>
+    </div>
+
+  </div><!-- end #chatPage -->
+
+  <script src="chat.js"></script>
+</body>
+</html>
